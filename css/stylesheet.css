@@ -1,0 +1,9 @@
+@font-face {
+    font-family: 'Rustic Roadway - Personal use';
+    src: url('../fonts/RusticRoadwayPersonaluse.woff') format('woff2'),
+        url('../fonts/RusticRoadwayPersonaluse.woff2') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+

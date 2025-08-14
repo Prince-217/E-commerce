@@ -1,0 +1,822 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+}
+.d-ib{
+    display: inline-block;
+
+}
+
+
+.bg{
+    position: relative;
+    background-color: #bee7ce;
+    width: 100%;
+}
+.container{
+    margin: 0 auto;
+    width: 1320px;
+    position: relative;
+}
+.glass{
+    position: absolute;
+    left: 410px;
+    top: 50px;
+}
+.adv{
+    width: 310px;
+    /*background-color: antiquewhite;*/
+    font-family: "Nova Square", sans-serif;
+    font-size: 12px;
+    font-weight: 100;
+    font-style: normal;
+}
+.bg .space{
+    width: 930px;
+
+}
+.lang{
+    position: absolute;
+    width: 80px;
+    right: 0;
+    /*background-color: brown;*/
+    
+}
+.btn{
+    border: none;
+    background-color: transparent;
+}
+
+.logo{
+    width: 200px;
+    height: 100px;
+}
+
+.logo img{
+    width: 50%;
+    height: 100%;
+    margin-bottom: 0;
+    size: 200px;
+}
+h2{
+    font-family: "Nova Square", sans-serif;
+    font-style: normal;
+    width: 50%;
+    height: 100%;
+    font-size: 30px;
+}
+
+.search{
+    width: 230px;
+    height: 35px; 
+    background-color: white;
+    border: 0.5px solid rgb(102, 99, 99);
+    border-radius: 10px;
+    padding-top: 8px;
+    text-align: center;
+}
+.search .s{
+    font-family: "Nova Square", sans-serif;
+    /* height: 30px; */
+    border: none;
+    color: #a7a7a7;    
+}
+
+.location{
+    width: 150px;
+    margin-left: 20px;
+    
+}
+.location .btn1{
+    font-family: "Nova Square", sans-serif;
+    height: 35px; 
+    width: 100%;
+    background-color: white;
+    color: #a7a7a7;
+    border: 0.5px solid rgb(102, 99, 99);
+    border-radius: 10px;
+}
+
+.space{
+    width: 610px;  
+}
+
+
+.icon{
+    width: auto;
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    
+}
+.third{
+    margin-top: 15px;
+}
+.gbox{
+    width: 150px;
+    height: auto;
+    padding: 7px;
+    background-color: green;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-family: "Nova Square", sans-serif;
+    font-size: 15px;
+}
+.menu{
+    width: 700px;
+}
+.menu li{
+    list-style: none;
+    
+}
+a{
+    color: black;
+    text-decoration: none;
+    font-size: 15px;        
+    margin-right: 10px; 
+    font-family: "Nova Square", sans-serif;   
+}
+.title{
+    margin-top: 80px;
+    padding: 20px;
+    width: 500px;
+    border-radius: 8px;
+    background-color: #bdbdbd;
+    margin: 30px auto;
+}
+.title h2{
+    font-size: 20px;
+
+}
+.tools p{
+    font-family: "Nova Square", sans-serif;
+    width: 340px;
+    
+}
+.tools .space{
+    width: 570px;
+}
+.tools .btns{
+    width: 410px;
+}
+.btns li{
+    display: inline-block;
+    margin-right: 10px;    
+}
+
+.btns .other-menu{
+    background-color: transparent;
+    border-radius: 3px;
+    border: 1px solid black;
+    padding: 5px;
+    transition: all 0.4s;
+}
+
+.btns .other-menu:hover{
+    border-radius: 3px;
+    border: 1px solid #145017;
+    background-color: #82e787;
+    
+}
+
+.btns .selection{
+    border: 0.2px solid black;
+    padding: 1.5px;
+    border-radius: 3px;
+    right: 0;
+}
+
+.btns li{
+    list-style: none;
+    margin-left: 0;
+}
+
+.selection select{
+    border: none;
+}
+section .container{
+    margin-bottom: 20px;
+}
+.container-product{
+    margin: 0 auto;
+    width: 1320px;
+}
+.container-product .item-box{
+    width: 320px;
+    padding: 10px;
+    position: relative;
+    border: 3px solid black;
+    border-radius: 15px;
+    transition: all 0.5s;
+}
+
+.container-product .item-box:hover{
+    border: 3px solid rgb(6, 238, 6);
+    transform:scale(0.9);
+}
+
+.container-product .ms-10{
+    margin-left: 10px;
+}
+.container-product .mt-10{
+    margin-top: 10px;
+}
+
+.item-img img{ 
+    margin: 0 auto;
+}
+
+
+.item-box .item-content{
+    width: 100%;
+    overflow: hidden;
+
+}
+.category{
+    color: grey;
+    font-family: "Nova Square", sans-serif;
+}
+
+.rating{
+    color: orange;
+}
+
+.pro-name{
+    font-family: "Nova Square", sans-serif;
+    font-size: 20px;
+}
+
+.num-rating{
+    color: grey;
+    font-family: "Nova Square", sans-serif;
+}
+
+.price{
+    font-family: "Nova Square", sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.price .line-thru{
+    text-decoration: line-through;
+    font-size: 15px;
+    margin-left: 10px;
+}
+
+.add{
+    margin-left: 120px;
+    display: inline-block;
+    color: white;
+    border: none;
+    background-color: green;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.item-box {
+    position: absolute;
+}
+
+.bdgs .deco{
+    position: absolute;
+    /* width: auto; */
+    padding: 5px 10px;
+    border-radius: 10px;
+    color: white;
+}
+
+.bg-green{
+    background-color: #12c412;
+}
+
+.bg-red{
+    background-color: #ec2a2a;
+}
+
+.odd{
+    top: 5px;
+    right: 5px;
+}
+
+.even{
+    top: 35px;
+    right: 5px;
+    width: auto;
+    /* height: 20px; */
+}
+
+.page-nav{
+    margin: 0 auto;
+    padding: 30px 0px 0px 560px;
+    width: 1320px;
+}
+
+.page-nav button{
+    padding: 15px;
+    font-size: 15px;
+    border-radius: 10px;
+}
+
+.page-nav .previous{
+    background-color: green;
+    color: white;
+}
+
+.page-nav .next{
+    background-color: green;
+    color: white;
+}
+
+.page-nav .pg-num{
+    background-color: #8eaa8f;
+    color: white;
+}
+
+footer{
+    background-color: rgb(189, 189, 189);
+    margin-top: 20px;
+    padding: 20px 0px;
+}
+
+.container-f{
+    margin: 0 auto;
+    width: 1320px;
+}
+
+.pg-info{
+    width: 545px;
+}
+
+.pg-info p{
+    color: #3b3b3b;
+}
+p .c-candy{
+    color: #117416;
+}
+
+.container-f .space{
+    width: 575px;
+}
+.soc-media{
+    width: 200px;
+}
+
+.cart-container{
+    padding-top: 50px;
+    width: 1320px;
+    margin: 0 auto;
+}
+
+.heading .mycart{
+    font-family: "Nova Square", sans-serif;
+    font-size: 40px;
+}
+
+.heading .available-products{
+    font-family: "Nova Square", sans-serif;
+    font-weight: 700;
+}
+
+.table{
+    margin-top: 20px;
+}
+
+.menu-row{
+    margin-bottom: 10px;
+    font-size: 15px;
+    background-color: rgba(167, 167, 167, 0.658);
+}
+
+
+.row{
+    /* background-color: grey; */
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.row .blank{
+    width: 250px;    
+}
+
+.row .product-image{
+    width: 250px;
+}
+
+
+.product-image img{
+   width: 150px; 
+}
+
+.row .product-name{
+    width: 200px;
+    text-align: center;  
+    font-family: "Nova Square", sans-serif; 
+} 
+.row .product-amount{
+    width: 100px;
+    text-align: center;
+    font-family: "Nova Square", sans-serif;
+   
+}
+
+.menu-row .product-status{
+    justify-content: center;
+    font-family: "Nova Square", sans-serif;
+}
+
+.row .product-status{
+    width: 250px;
+    font-family: "Nova Square", sans-serif;
+}
+
+.product-status .st-box{
+    width: 100px;
+    margin: 0 auto;
+    color: white;
+    font-family: "Nova Square", sans-serif;
+    background-color: #19b413;
+    padding: 6px 12px;
+    border-radius: 10px;
+    transition: all 0.5s;
+}
+
+.row .product-action{
+    width: 200px;  
+   font-family: "Nova Square", sans-serif;
+}
+
+.product-action .x-box{
+    width: 100px;
+    margin: 0 auto;
+    color: white;
+    background-color: #19b413;
+    padding: 6px 12px;
+    border-radius: 10px;
+    transition: all 0.5s;
+}
+
+.row .product-remove{
+    font-family: "Nova Square", sans-serif;
+}
+
+.row .product-remove i{
+    width: 180px;
+    font-size: 30px; 
+    text-align: center;
+    color: #c0c0c0; 
+    transition: all 0.5s; 
+}
+
+.table{
+    text-align: center;
+}
+
+
+.out-stock{
+    width: 100px;
+    margin: 0 auto;
+    color: white;
+    font-family: "Nova Square", sans-serif;
+    background-color: #dd3939;
+    padding: 6px 12px;
+    border-radius: 10px;
+    transition: all 0.5s;
+}
+
+.purple-color{
+    width: 100px;
+    margin: 0 auto;
+    color: white;
+    font-family: "Nova Square", sans-serif;
+    background-color: rgb(85, 33, 85);
+    padding: 6px 12px;
+    border-radius: 10px;
+    transition: all 0.5s;
+}
+
+
+.cursor-hover:hover{
+    border: 1.5px solid rgb(25, 73, 21);
+    transform: scaleX(0.9);
+    cursor: pointer;
+}
+
+.product-remove i:hover{
+    border-radius: 8px;
+    background-color: red;
+    color: white;
+    cursor: pointer;
+}
+
+
+.container-3{
+    position: relative;
+    width: 1320px;
+    height: 1000px;
+    margin: 50px auto;
+    padding: 20px;
+    background: rgba(130, 126, 239, 0.52);
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(8.3px);
+    -webkit-backdrop-filter: blur(8.3px);
+}
+
+.container-3 .heading{
+    font-family: "Nova Square", sans-serif;
+    margin-top: 20px;
+}
+
+
+.container-3 p{
+    font-size: 15px;
+}
+
+
+.product-list{
+    /* background-color: burlywood; */
+    width: 850px;
+    height: 1000px;
+    margin-top: 30px;
+}
+
+.product-list .head-sent{
+    font-family: "Nova Square", sans-serif;
+    background-color: #9bec90; 
+    padding: 10px;  
+    border: 2px solid #0c7715;
+    border-radius: 10px; 
+}
+
+.product-list .selected-products{
+    margin-top: 30px;
+    /* background-color:brown; */
+    height: auto;
+    border-top: 1.5px solid grey;
+}
+
+.selected-products img{
+    width: 90px;
+}
+
+.selected-products .product-name{
+    width: 350px;
+    font-family: "Nova Square", sans-serif;
+    padding-left: 25px;
+}
+
+.product-name i{
+    color: #ec1212;
+}
+
+
+.btons button{
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 3px;
+    /* background-color: transparent; */
+    /* letter-spacing: 2px; */
+    font-size: 20px;
+    height: 35px;
+    border: 1px solid rgb(185, 185, 185);
+}
+
+.btons .plus{
+    background-color: #19cc1360;
+}
+
+.btons .remove{
+    background-color: #eb2c2c8a;
+}
+
+.selected-products .t-price{
+    width: 150px;
+    font-family: "Nova Square", sans-serif;
+    text-align: center;
+}
+
+.last-product{
+    border-bottom: 1.5px solid grey;
+}
+
+.con-shop{
+    color: white;
+    width: 150px;
+    height: 40px;
+    background-color: #19b413;
+    font-size: 15px;
+    border: none;
+    border-radius: 10px;
+    padding: 5px;
+    margin-top: 20px;
+}
+
+.proc-cout{
+    color: white;
+    width: 150px;
+    height: 40px;
+    background-color: #111750;
+    font-size: 15px;
+    border: none;
+    border-radius: 10px;
+    padding: 5px;
+    margin: 20px 0px 0px 550px;
+
+}
+
+.pay-box {
+    margin-left: 20px;
+    padding: 10px;
+    border: 1px solid rgb(189, 188, 188);
+    border-radius: 15px;
+    width: 400px;
+    /* From https://css.glass */
+    background: rgba(135, 231, 113, 0.53);
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(9.1px);
+    -webkit-backdrop-filter: blur(9.1px);
+    
+}
+
+.pay-box ul{
+    border: 1px solid #000000;
+    border-radius: 8px;
+    list-style: none;
+    margin: 0;
+    padding: 10px;   
+    font-family: "Nova Square", sans-serif;
+}
+
+.pay-box h2{
+    margin-bottom: 20px;
+}
+
+.pay-box ul .b-top {
+    border-top: 1px solid #000000;
+    
+}
+
+.pay-box li .ml-30 {
+    margin-left: 80%;
+}
+
+.pay-box .gt-check{
+    width: 100%;
+    height: 40px;
+    color: white;
+    font-size: 15px;
+    font-family: "Nova Square", sans-serif;
+    background-color: green;
+    border-radius: 10px;
+    margin: 10px 0px 10px 0px;
+
+}
+
+.pay-box .note {
+    font-size: 13px;
+    color: rgb(0, 0, 0);
+}
+
+.pay-box h5{
+    text-align: center;
+    font-family: "Nova Square", sans-serif;
+    font-size: 15px;
+}
+
+.pay-box .promo-gift{
+    text-align: center;
+    width: 100%;
+    height: 30px;
+    border: 1px solid grey;
+    border-radius: 10px;
+}
+
+.note .tnc{
+    color: green;
+}
+
+.redeem{
+    color: #14144d;
+    font-family: "Nova Square", sans-serif;
+    font-weight: 600;
+    background-color: transparent;
+    width: 100%;
+    border: 3px solid #14144d;
+    border-radius: 10px;
+    padding: 10px 0px;
+    margin-top: 30px;
+}
+
+.tandc{
+    font-size: 8px;
+    color: #0e830a;  
+    margin-top: 10px;
+}
+
+.b-now{
+    position: absolute;
+    color: white;
+    width: 150px;
+    height: 40px;
+    background-color: #111750;
+    font-size: 15px;
+    border: none;
+    border-radius: 10px;
+    padding: 5px;
+    position: absolute;
+    bottom: 10px;
+    right: 25px;
+}
+
+.ftr{
+    margin-top: 100px;
+}
+
+body{
+    background-image: url('../images/bg7.jfif');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.review-container{
+    text-align: center;
+    margin: 20px auto;
+    width: 1320px;
+}
+
+.review-container .revu-header{
+    font-family: "Nova Square", sans-serif;
+    font-size: 25px;
+}
+
+.revu-header .review{
+    color: white;
+    background-color: #0e830a;
+    padding: 10px 20px;
+    border-radius: 15px;
+}
+
+.review-container-2{
+    margin: 30px auto 45px auto;
+    width: 1320px; 
+    /* background-color: antiquewhite; */
+    padding: 0 auto;
+}
+
+.r-box{
+    width: 400px;
+    height: 450px;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: rgba(255, 255, 255, 0.349);
+    margin-left: 10px;
+}
+
+.r-box .ex-border{
+    border: 2px solid black;
+    border-radius: 10px;
+    width: 100%;
+    height: 100%;
+    padding: 5px;
+}
+
+.dp-img{
+    width: 150px;
+    height: 150px;
+    border-radius: 100%;
+    background-color: grey;
+    margin: 0 auto;
+}
+
+.dp-img img{
+    width: 100%;
+    height: 100%;
+    border-radius: 100%;
+    overflow: hidden;
+}
+
+.r-content{
+    height: 50%;
+    text-align: center;
+    font-family: "Nova Square", sans-serif;
+    margin-top: 20px;
+}
+
+.user-name{
+    text-align: center;
+    margin-top: 20px;
+    font-size: 20px;
+    font-family: "Nova Square", sans-serif;
+}
+
+.star{
+    text-align: center;
+    color: rgb(235, 123, 18);
+}
+
+.pg3-ftr{
+    margin-bottom: 0px;
+}
